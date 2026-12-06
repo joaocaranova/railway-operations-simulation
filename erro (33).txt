@@ -1,0 +1,9 @@
+Parque cheio: não é possível estacionar o comboio C09 na chegada das 08:50
+Colisão entre o comboio C02 da Partida e o comboio C10 da Chegada
+Parque cheio: não é possível estacionar o comboio C11 na chegada das 09:03
+Colisão entre o comboio C10 da Chegada e o comboio C10 da Partida
+Colisão entre o comboio C12 da Chegada e o comboio C12 da Partida
+Não existem comboios disponíveis para efectuar a partida das 09:40
+Colisão entre o comboio C13 da Chegada e o comboio C13 da Partida
+Colisão entre o comboio C13 da Partida e o comboio C14 da Chegada
+Colisão entre o comboio C14 da Chegada e o comboio C14 da Partida
